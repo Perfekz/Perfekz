@@ -61,7 +61,7 @@ Aplicación de gestión de finanzas personales que permite registrar ingresos y 
 
 **Tecnologías:** C# · ASP.NET Core · JavaScript · SQL Server · Tailwind CSS · Docker
 
-### 📊 [Análisis de la Canasta Básica y el Salario Mínimo](https://github.com/Luis-Alain/canasta-basica-salario)
+### 📊 [Análisis de la Canasta Básica y el Salario Mínimo](https://github.com/sadhub10/SIC-2026-Aulas-Pa-C-y-Pa-D/tree/main/Proyectos%20PYTHON/Pa-D/Galaxy%20Vanguard)
 
 Aplicación orientada a la recopilación y análisis de datos sobre el salario mínimo y el costo de la canasta básica de alimentos en Panamá. Busca facilitar la exploración de la relación entre los ingresos de la población y el costo de los productos esenciales mediante el procesamiento y la presentación de información.
 
