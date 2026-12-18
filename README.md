@@ -84,7 +84,7 @@ Aplicación orientada a la recopilación y análisis de datos sobre el salario m
 
 Estoy abierto a explorar nuevas oportunidades profesionales y a contribuir en proyectos de alto impacto.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Erick%20Hou%20Ho)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erick-hou-ho-68709a38b/)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@erkzhh1)
 [![Correo electrónico](https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:erickhou.u@gmail.com)
 
